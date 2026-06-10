@@ -1,0 +1,6 @@
+{
+  "name": "Grocery Management App",
+  "description": "A comprehensive grocery management application with a 1,000-product seed database, interactive POS customer billing, tax invoice receipt generation, automated inventory stock alerts, and a polished Zepto-style green theme catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
